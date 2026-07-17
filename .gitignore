@@ -1,0 +1,14 @@
+# Data files (fetched via `make data`, not tracked in the repo)
+data/
+
+# Build artifacts
+*.o
+*.out
+core
+rss-news-search
+rss-news-search.efence
+rss-news-search.purify
+
+# Editor/OS junk
+*~
+.DS_Store
